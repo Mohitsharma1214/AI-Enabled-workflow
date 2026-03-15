@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-03-14T15:39:20.021679+00:00",
+  "source_failures": {
+    "youtube": "post() got an unexpected keyword argument 'proxies'",
+    "reddit": "'FileFinder' object has no attribute 'find_module'",
+    "twitter": "'FileFinder' object has no attribute 'find_module'"
+  },
+  "total_items": 10,
+  "insights": {
+    "counts_by_source": {
+      "news": 5
+    },
+    "top_topics": [
+      "bitcoin",
+      "stablecoin"
+    ],
+    "top_hooks": [
+      "Brazil industry giants representing 850 companies decry stablecoin...",
+      "The math behind Strategy\u2019s path to 1 million...",
+      "AI developers may not be keen on crypto,...",
+      "Bitcoin holds $71,000 despite Trump warning of strikes...",
+      "Bitcoin can survive 72% of the world's submarine..."
+    ],
+    "narrative_patterns": [
+      "general",
+      "warning",
+      "prediction"
+    ],
+    "sample_titles": [
+      "Brazil industry giants representing 850 companies decry stablecoin tax threat",
+      "The math behind Strategy\u2019s path to 1 million bitcoin by the end of 2026",
+      "AI developers may not be keen on crypto, but stablecoins are the secret to agentic finance, crypto insiders say",
+      "Bitcoin holds $71,000 despite Trump warning of strikes on Iran's oil-rich Kharg Island",
+      "Bitcoin can survive 72% of the world's submarine cables being cut, but a targeted attack on five hosting providers could cripple it"
+    ]
+  },
+  "ideas": [
+    {
+      "platform": "instagram",
+      "hook": "90% of traders will miss this bitcoin signal this week.",
+      "topic": "bitcoin",
+      "angle": "Build a short-form high retention story around bitcoin: what crowd believes, what data says, and the action takeaway.",
+      "script_outline": "0-3s Hook: 90% of traders will miss this bitcoin signal this week.\n3-20s Story: Show why bitcoin is trending with one surprising data point and one market context line.\n20-25s Insight: Give one practical action or risk filter retail can apply immediately.\n25-30s CTA: Ask if the audience wants part 2 with exact indicators and entry/exit checklist."
+    },
+    {
+      "platform": "instagram",
+      "hook": "This stablecoin setup could flip the market narrative fast.",
+      "topic": "stablecoin",
+      "angle": "Break down the main stablecoin risk signal, who gets hurt first, and one risk-control rule viewers can use today.",
+      "script_outline": "0-3s Hook: This stablecoin setup could flip the market narrative fast.\n3-20s Story: Show why stablecoin is trending with one surprising data point and one market context line.\n20-25s Insight: Give one practical action or risk filter retail can apply immediately.\n25-30s CTA: Ask if the audience wants part 2 with exact indicators and entry/exit checklist."
+    },
+    {
+      "platform": "instagram",
+      "hook": "Nobody told retail what this ethereum move really means.",
+      "topic": "ethereum",
+      "angle": "Frame a realistic 30-day ethereum scenario using one macro trigger and one on-chain confirmation metric.",
+      "script_outline": "0-3s Hook: Nobody told retail what this ethereum move really means.\n3-20s Story: Show why ethereum is trending with one surprising data point and one market context line.\n20-25s Insight: Give one practical action or risk filter retail can apply immediately.\n25-30s CTA: Ask if the audience wants part 2 with exact indicators and entry/exit checklist."
+    },
+    {
+      "platform": "instagram",
+      "hook": "90% of traders will miss this etf signal this week.",
+      "topic": "etf",
+      "angle": "Build a short-form high retention story around etf: what crowd believes, what data says, and the action takeaway.",
+      "script_outline": "0-3s Hook: 90% of traders will miss this etf signal this week.\n3-20s Story: Show why etf is trending with one surprising data point and one market context line.\n20-25s Insight: Give one practical action or risk filter retail can apply immediately.\n25-30s CTA: Ask if the audience wants part 2 with exact indicators and entry/exit checklist."
+    },
+    {
+      "platform": "instagram",
+      "hook": "This altcoin setup could flip the market narrative fast.",
+      "topic": "altcoin",
+      "angle": "Break down the main altcoin risk signal, who gets hurt first, and one risk-control rule viewers can use today.",
+      "script_outline": "0-3s Hook: This altcoin setup could flip the market narrative fast.\n3-20s Story: Show why altcoin is trending with one surprising data point and one market context line.\n20-25s Insight: Give one practical action or risk filter retail can apply immediately.\n25-30s CTA: Ask if the audience wants part 2 with exact indicators and entry/exit checklist."
+    },
+    {
+      "platform": "youtube",
+      "hook": "Is ethereum the next big breakout or a trap?",
+      "topic": "ethereum",
+      "angle": "Frame a realistic 30-day ethereum scenario using one macro trigger and one on-chain confirmation metric.",
+      "script_outline": "0-3s Hook: Is ethereum the next big breakout or a trap?\n3-20s Story: Show why ethereum is trending with one surprising data point and one market context line.\n20-25s Insight: Give one practical action or risk filter retail can apply immediately.\n25-30s CTA: Ask if the audience wants part 2 with exact indicators and entry/exit checklist."
+    },
+    {
+      "platform": "youtube",
+      "hook": "What smart money is doing in etf right now.",
+      "topic": "etf",
+      "angle": "Build a depth-first contrarian story around etf: what crowd believes, what data says, and the action takeaway.",
+      "script_outline": "0-3s Hook: What smart money is doing in etf right now.\n3-20s Story: Show why etf is trending with one surprising data point and one market context line.\n20-25s Insight: Give one practical action or risk filter retail can apply immediately.\n25-30s CTA: Ask if the audience wants part 2 with exact indicators and entry/exit checklist."
+    },
+    {
+      "platform": "youtube",
+      "hook": "The real reason altcoin is dominating crypto headlines.",
+      "topic": "altcoin",
+      "angle": "Break down the main altcoin risk signal, who gets hurt first, and one risk-control rule viewers can use today.",
+      "script_outline": "0-3s Hook: The real reason altcoin is dominating crypto headlines.\n3-20s Story: Show why altcoin is trending with one surprising data point and one market context line.\n20-25s Insight: Give one practical action or risk filter retail can apply immediately.\n25-30s CTA: Ask if the audience wants part 2 with exact indicators and entry/exit checklist."
+    },
+    {
+      "platform": "twitter",
+      "hook": "Thread: 5 signals that altcoin momentum is building.",
+      "topic": "altcoin",
+      "angle": "Break down the main altcoin risk signal, who gets hurt first, and one risk-control rule viewers can use today.",
+      "script_outline": "0-3s Hook: Thread: 5 signals that altcoin momentum is building.\n3-20s Story: Show why altcoin is trending with one surprising data point and one market context line.\n20-25s Insight: Give one practical action or risk filter retail can apply immediately.\n25-30s CTA: Ask if the audience wants part 2 with exact indicators and entry/exit checklist."
+    },
+    {
+      "platform": "twitter",
+      "hook": "Thread: Why most people are misreading regulation this cycle.",
+      "topic": "regulation",
+      "angle": "Frame a realistic 30-day regulation scenario using one macro trigger and one on-chain confirmation metric.",
+      "script_outline": "0-3s Hook: Thread: Why most people are misreading regulation this cycle.\n3-20s Story: Show why regulation is trending with one surprising data point and one market context line.\n20-25s Insight: Give one practical action or risk filter retail can apply immediately.\n25-30s CTA: Ask if the audience wants part 2 with exact indicators and entry/exit checklist."
+    },
+    {
+      "platform": "twitter",
+      "hook": "Thread: The hidden bitcoin narrative institutions watch first.",
+      "topic": "bitcoin",
+      "angle": "Build a depth-first contrarian story around bitcoin: what crowd believes, what data says, and the action takeaway.",
+      "script_outline": "0-3s Hook: Thread: The hidden bitcoin narrative institutions watch first.\n3-20s Story: Show why bitcoin is trending with one surprising data point and one market context line.\n20-25s Insight: Give one practical action or risk filter retail can apply immediately.\n25-30s CTA: Ask if the audience wants part 2 with exact indicators and entry/exit checklist."
+    }
+  ]
+}

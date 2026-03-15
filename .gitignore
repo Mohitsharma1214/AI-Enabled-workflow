@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Environment
+.env
+
+# Data artifacts
+data/*.json
+data/*.md
+!data/.gitkeep
+
+# Editor
+.vscode/
+
+# Frontend dependencies/build
+frontend/node_modules/
+frontend/.next/
+
+# Submission video binaries
+submission/demo-video/*.mp4
+submission/demo-video/*.mov
+submission/demo-video/*.mkv

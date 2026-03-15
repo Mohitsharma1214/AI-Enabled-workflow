@@ -1,0 +1,80 @@
+[
+  {
+    "source": "reddit",
+    "title": "Swiss e-voting pilot can't count 2,048 ballots after USB keys fail to decrypt them",
+    "url": "https://www.reddit.com/r/crypto/comments/1rrb1mg/swiss_evoting_pilot_cant_count_2048_ballots_after/",
+    "engagement": 66.0,
+    "meta": {
+      "score": 54,
+      "comments": 6,
+      "author": "Natanael_L",
+      "mode": "reddit-json-fallback"
+    },
+    "created_at": "2026-03-11T23:58:54+00:00"
+  },
+  {
+    "source": "reddit",
+    "title": "Instagram quietly drops end-to-end encrypted chats",
+    "url": "https://www.reddit.com/r/crypto/comments/1rsx3xi/instagram_quietly_drops_endtoend_encrypted_chats/",
+    "engagement": 50.0,
+    "meta": {
+      "score": 48,
+      "comments": 1,
+      "author": "Natanael_L",
+      "mode": "reddit-json-fallback"
+    },
+    "created_at": "2026-03-13T19:27:54+00:00"
+  },
+  {
+    "source": "reddit",
+    "title": "How \"Strengthening Crypto\" Broke Authentication: FreshRSS and bcrypt's 72-Byte Limit",
+    "url": "https://www.reddit.com/r/crypto/comments/1rqlkew/how_strengthening_crypto_broke_authentication/",
+    "engagement": 21.0,
+    "meta": {
+      "score": 11,
+      "comments": 5,
+      "author": "ScottContini",
+      "mode": "reddit-json-fallback"
+    },
+    "created_at": "2026-03-11T05:50:40+00:00"
+  },
+  {
+    "source": "reddit",
+    "title": "Are there different methods for lifting a point to an eilliptic curve point to a suitable hyperelliptic curve cover than Weil descent?",
+    "url": "https://www.reddit.com/r/crypto/comments/1rps8sn/are_there_different_methods_for_lifting_a_point/",
+    "engagement": 9.0,
+    "meta": {
+      "score": 9,
+      "comments": 0,
+      "author": "AbbreviationsGreen90",
+      "mode": "reddit-json-fallback"
+    },
+    "created_at": "2026-03-10T09:25:51+00:00"
+  },
+  {
+    "source": "reddit",
+    "title": "Seeking reviews on f6s",
+    "url": "https://www.reddit.com/r/crypto/comments/1rtt8iq/seeking_reviews_on_f6s/",
+    "engagement": 1.0,
+    "meta": {
+      "score": 1,
+      "comments": 0,
+      "author": "Difficult_Jicama_759",
+      "mode": "reddit-json-fallback"
+    },
+    "created_at": "2026-03-14T19:59:38+00:00"
+  },
+  {
+    "source": "reddit",
+    "title": "AES cipher internals in Excel",
+    "url": "https://www.reddit.com/r/crypto/comments/1rt7imc/aes_cipher_internals_in_excel/",
+    "engagement": 1.0,
+    "meta": {
+      "score": 1,
+      "comments": 0,
+      "author": "HouseSubstantial2871",
+      "mode": "reddit-json-fallback"
+    },
+    "created_at": "2026-03-14T02:29:13+00:00"
+  }
+]
